@@ -1,0 +1,11 @@
+{
+ "name": "Cold Plunge Kit builder",
+ "description": "Draws the DIVELUX Wellness Cold Plunge Sign & Log Kit in the current file.",
+ "code": "divelux/penpot-cold-plunge-kit/dca68295cab33d71733a91255412129d073cd424/plugin/plugin.js",
+ "permissions": [
+  "content:read",
+  "content:write",
+  "library:read",
+  "library:write"
+ ]
+}
